@@ -1,3 +1,3 @@
-Casos de uso
+Wiki
 
 
